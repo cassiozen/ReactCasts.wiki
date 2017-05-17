@@ -20,6 +20,8 @@ In newer versions of VSCode you might need to do something like:
 }
 ```
 
+If you use Atom, you can achieve a similar effect by changing the atom's user CSS. Here's an example: https://gist.github.com/cassiozen/d1011664f4afc7a3e5004e65e9b35a8d
+
 **Q: Why do you use such a crazy font setup?**  
 Well, being an "all-code" video series, I thought it would be good to at least have a nice combination of fonts =]﻿
 
