@@ -12,6 +12,14 @@ I actually use two different fonts. My default font is Operator Sans, but using 
 }
 ```
 
+In newer versions of VSCode you might need to do something like:
+
+```css
+.mtk4 {
+  font-family: 'fira code';
+}
+```
+
 **Q: Why do you use such a crazy font setup?**  
 Well, being an "all-code" video series, I thought it would be good to at least have a nice combination of fonts =]﻿
 
