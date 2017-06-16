@@ -25,6 +25,9 @@ If you use Atom, you can achieve a similar effect by changing the atom's user CS
 **Q: Why do you use such a crazy font setup?**  
 Well, being an "all-code" video series, I thought it would be good to at least have a nice combination of fonts =]﻿
 
+**Q: What browser is this? Looks like a custom themed version of chrome?﻿**  
+I use Opera, which is basically Chrome with built-in ad blocker, energy saving and VPN.﻿
+
 **Q: Can I suggest / Request a screencast?**  
 Yes, just [open an issue](https://github.com/cassiozen/ReactCasts/issues).
  
