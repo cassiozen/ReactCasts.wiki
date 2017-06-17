@@ -28,6 +28,9 @@ Well, being an "all-code" video series, I thought it would be good to at least h
 **Q: What browser is this? Looks like a custom themed version of chrome?﻿**  
 I use Opera, which is basically Chrome with built-in ad blocker, energy saving and VPN.﻿
 
+**Q: Which mind-mapping app do you use in some of your videos?**
+I use https://www.text2mindmap.com (with a custom stylesheet)﻿
+
 **Q: Can I suggest / Request a screencast?**  
 Yes, just [open an issue](https://github.com/cassiozen/ReactCasts/issues).
  
